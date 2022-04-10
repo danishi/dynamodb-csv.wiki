@@ -1,1 +1,1 @@
-Welcome to the DynamoDBCSV wiki!
+Welcome to the dynamodb-csv wiki!
